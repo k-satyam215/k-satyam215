@@ -1,137 +1,141 @@
 # 👋 Hi, I'm Satyam Kumar
 
-🎓 MCA (Computer Science) — Indian Institute of Technology Patna  
-🤖 Agentic AI / LLM Engineer focused on building real-world Generative AI systems  
+🎓 MCA (Computer Science) — Indian Institute of Technology Patna
+
+🤖 Agentic AI Engineer | LLM Systems | RAG Pipelines | Generative AI
 
 ---
 
 ## 🚀 About Me
 
-I build practical Generative AI systems that go beyond chatbots — focusing on reasoning, structured workflows, and real-world problem-solving.
+I build production-oriented AI systems that can reason, retrieve knowledge, use tools, and take actions — not just generate text.
 
-My work involves:
+My work focuses on Agentic AI, LLM orchestration, Retrieval-Augmented Generation (RAG), and multi-agent workflows using LangGraph, FastAPI, and Model Context Protocol (MCP).
 
-- Designing **agentic AI systems** using LangGraph and LangChain  
-- Building **Retrieval-Augmented Generation (RAG)** pipelines for grounded responses  
-- Developing **LLM-powered applications** with structured workflows and evaluation  
-- Implementing **multi-step reasoning systems** with tool usage and control flows  
-- Applying **MCP (Model Context Protocol)** for structured agent communication  
-- Deploying and managing systems using **Docker and CI/CD pipelines (GitHub Actions)**  
-
-I focus on building **reliable, explainable, and production-oriented AI systems**.
+Across my projects, I have built AI systems spanning autonomous software engineering, career intelligence, and legal advisory domains with 337+ automated tests, Dockerized deployments, CI/CD pipelines, and cloud-hosted demos.
 
 ---
 
-## 🧠 Core Skills
+## 🧠 Core Expertise
 
-### 💻 Programming
-- Python, SQL, Java  
-- Data Structures & Algorithms  
+### Agentic AI & LLM Engineering
 
-### 🤖 Generative AI & LLM Engineering
-- Prompt Engineering, LLM Evaluation  
-- Retrieval-Augmented Generation (RAG)  
-- Advanced RAG (HyDE, MMR, Re-ranking)  
-- Hugging Face Transformers, Groq APIs  
+* LangGraph
+* LangChain
+* Model Context Protocol (MCP)
+* Multi-Agent Systems
+* Tool Calling
+* Prompt Engineering
+* Reflection Loops
+* LLM Evaluation
 
-### ⚡ Agentic AI Systems
-- LangGraph (multi-agent workflows)  
-- LangChain orchestration  
-- MCP (Model Context Protocol)  
-- Tool Calling, ReAct Agents  
-- Structured reasoning workflows  
+### Retrieval & RAG
 
-### 🧠 Machine Learning & NLP
-- Text Processing, Embeddings, Semantic Search  
-- Classification, Regression  
+* Advanced RAG
+* HYDE
+* MMR Re-ranking
+* Query Decomposition
+* Semantic Search
+* Dense + Sparse Retrieval
+* FAISS
+* ChromaDB
+* Pinecone
 
-### 🛠️ Backend & DevOps
-- FastAPI, Streamlit  
-- Docker, Docker Compose  
-- Git, GitHub  
-- GitHub Actions (CI/CD pipelines)  
+### Backend & DevOps
 
-### 🗄️ Databases
-- ChromaDB, FAISS  
-- PostgreSQL, SQLite  
+* FastAPI
+* Docker
+* Docker Compose
+* GitHub Actions
+* CI/CD
+* Streamlit
+* Async Python
 
----
+### Programming
 
-## 🚀 Featured Projects
-
-### 🐞 RepoMind AI — Autonomous Software Engineering Agent  
-🔗 https://github.com/k-satyam215/repomind-ai  
-
-- Built an autonomous system to analyze repositories, detect bugs, generate fixes, and create pull requests  
-- Implemented multi-agent workflows using LangGraph and MCP for structured reasoning and coordination  
-- Designed validation loops to ensure reliable fix generation  
-- Containerized services using Docker and orchestrated workflows with Docker Compose  
-- Integrated persistent vector memory (ChromaDB) for improved context reuse  
+* Python
+* Java
+* SQL
 
 ---
 
-### 💼 AI Career Copilot — Agentic GenAI System  
-🔗 https://github.com/k-satyam215/ai-career-copilot  
+# 🚀 Featured Projects
 
-- Built a system for resume evaluation, ATS validation, and interview preparation  
-- Implemented hybrid RAG (dense + keyword retrieval) for job-resume matching  
-- Designed agent-based pipelines for scoring, feedback, and question generation  
-- Structured multi-step workflows for controlled LLM reasoning  
+## 🐞 RepoMind AI — Autonomous Software Engineering Agent
 
----
+🔗 GitHub: https://github.com/k-satyam215/repomind-ai
 
-### 💬 Conversational RAG System (PDF Q&A)  
-🔗 https://github.com/k-satyam215/RAG-Q-A-Conversation-with-pdf  
+🔗 Live Demo: https://huggingface.co/spaces/Satyam970/repomind-ai
 
-- Developed a document Q&A system with chat history awareness  
-- Implemented semantic retrieval using embeddings and vector databases  
-- Built interactive UI using Streamlit  
+* Built an autonomous AI debugging agent that performs repository analysis, bug detection, fix generation, validation, and automated GitHub PR creation.
+* Designed a stateful LangGraph workflow with reflection-driven retry loops and async parallel processing.
+* Implemented MCP-powered tool execution, sandboxed pytest validation, and ChromaDB vector memory.
+* Achieved a 68.2% fix success rate across real open-source repositories.
+* Delivered Dockerized deployment, CI/CD, SSE streaming, and 70 automated tests.
 
 ---
 
-### 🌐 AI Research Agent  
-🔗 https://github.com/k-satyam215/Chat-with-search-on-web  
+## 💼 AI Career Copilot — Agentic Resume Evaluation & Interview Preparation
 
-- Built a tool-augmented agent using web search APIs  
-- Implemented ReAct-style reasoning for query handling  
+🔗 GitHub: https://github.com/k-satyam215/ai-career-copilot
+
+🔗 Live Demo: https://ai-career-copilot-jeutufwmktd6pghwoqkvqo.streamlit.app
+
+* Built a 7-agent evaluation platform for ATS validation, resume scoring, career guidance, and interview preparation.
+* Implemented hybrid RAG using HYDE, MMR re-ranking, dense retrieval, and keyword filtering.
+* Developed FastAPI APIs, MCP tools, and Streamlit interfaces.
+* Delivered 157 automated tests with 91% coverage and production-ready CI/CD workflows.
+
+---
+
+## ⚖️ AI Legal Advisor — Hybrid RAG System for Indian Law
+
+🔗 GitHub: https://github.com/k-satyam215/legal-ai
+
+* Built a Hindi/Hinglish-aware legal assistance platform using FastAPI, FAISS, BM25, LangChain, and LLMs.
+* Implemented hybrid retrieval, grounded legal citations, conversational memory, legal notice generation, and timeline creation.
+* Developed production-ready APIs, Docker deployment, and GitHub Actions CI/CD.
+* Delivered 110+ automated tests and reliability-focused RAG architecture.
 
 ---
 
 ## 💼 Internship Experience
 
-### AI/ML Intern — Generative AI  
-**Edunet Foundation (IBM SkillsBuild | AICTE)**  
+### AI/ML Intern — Generative AI
 
-- Built AI Career Copilot system during internship  
-- Worked on RAG pipelines and agent-based workflows  
-- Gained hands-on experience in LLM-based system design  
+Edunet Foundation (IBM SkillsBuild | AICTE)
 
----
+* Built AI Career Copilot using LangChain, FastAPI, MCP, and hybrid RAG.
+* Designed multi-agent workflows and retrieval pipelines.
+* Implemented automated testing, Docker deployment, and CI/CD workflows.
 
-### Virtual Cloud Intern  
-**Microsoft Elevate (AICTE Initiative)**  
+### Virtual Cloud Intern
 
-- Learned fundamentals of Azure cloud infrastructure  
-- Explored deployment concepts for scalable systems  
+Microsoft Elevate (AICTE Initiative)
+
+* Explored Azure cloud fundamentals and deployment concepts.
+* Learned scalable cloud architecture and AI application deployment principles.
 
 ---
 
 ## 🏆 Certifications
 
-- Oracle Cloud Infrastructure AI Foundations  
-- Google AI Essentials  
-- Kaggle AI Agents Program  
-- Generative AI with LangChain & Hugging Face  
-- AI/ML Internship (IBM SkillsBuild)
+* Oracle Cloud Infrastructure AI Foundations
+* Google AI Essentials
+* Kaggle AI Agents Program
+* Generative AI with LangChain & Hugging Face
+* AI/ML Internship – IBM SkillsBuild
 
 ---
 
 ## 📫 Connect With Me
 
-- 🔗 LinkedIn: https://linkedin.com/in/satyam-kumar-266b38254  
-- 💻 GitHub: https://github.com/k-satyam215  
-- 📧 Email: satyam.ai.dev@gmail.com  
+💼 LinkedIn: https://linkedin.com/in/satyam-kumar-266b38254
+
+💻 GitHub: https://github.com/k-satyam215
+
+📧 Email: [satyam.ai.dev@gmail.com](mailto:satyam.ai.dev@gmail.com)
 
 ---
 
-⭐ *Focused on building real-world AI systems with structured reasoning and practical impact.*
+⭐ Building Agentic AI systems, LLM applications, and production-grade RAG pipelines.
