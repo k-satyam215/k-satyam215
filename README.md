@@ -1,141 +1,56 @@
-# 👋 Hi, I'm Satyam Kumar
+# Satyam Kumar
 
-🎓 MCA (Computer Science) — Indian Institute of Technology Patna
+MCA (Computer Science) candidate at **Indian Institute of Technology Patna**  
+**AI Engineer | Agentic AI · LLM Systems · RAG**
 
-🤖 Agentic AI Engineer | LLM Systems | RAG Pipelines | Generative AI
+## About
 
----
+I build end-to-end AI applications that combine LLM orchestration, retrieval, tool use, APIs, testing, and deployment. My work spans autonomous software engineering, career intelligence, and Hindi/Hinglish legal information.
 
-## 🚀 About Me
+Across three projects, I have **503 automated tests**: RepoMind AI (**140 pytest tests**), AI Career Copilot (**161 pytest tests**), and AI Legal Advisor (**202 pytest tests**).
 
-I build production-oriented AI systems that can reason, retrieve knowledge, use tools, and take actions — not just generate text.
+## Technical focus
 
-My work focuses on Agentic AI, LLM orchestration, Retrieval-Augmented Generation (RAG), and multi-agent workflows using LangGraph, FastAPI, and Model Context Protocol (MCP).
+- **Agentic AI:** LangGraph, LangChain, MCP, multi-agent workflows, tool calling, evaluation
+- **Retrieval:** RAG, FAISS, BM25, ChromaDB, hybrid search, reranking
+- **Backend & delivery:** Python, FastAPI, Docker, Streamlit, GitHub Actions, CI/CD, pytest
 
-Across my projects, I have built AI systems spanning autonomous software engineering, career intelligence, and legal advisory domains with 337+ automated tests, Dockerized deployments, CI/CD pipelines, and cloud-hosted demos.
+## Featured projects
 
----
+### RepoMind AI — Autonomous Software Engineering Agent
 
-## 🧠 Core Expertise
+[GitHub](https://github.com/k-satyam215/repomind-ai) · [Live demo](https://huggingface.co/spaces/Satyam970/repomind-ai)
 
-### Agentic AI & LLM Engineering
+- LangGraph workflow for repository analysis, candidate bug detection, focused patch generation, and isolated pytest validation.
+- MCP-powered tools, ChromaDB memory, async processing, SSE progress, Docker, and CI/CD.
+- Includes a reproducible benchmark runner for real open-source repositories; **no benchmark success percentage is claimed**.
+- **140 pytest tests.**
 
-* LangGraph
-* LangChain
-* Model Context Protocol (MCP)
-* Multi-Agent Systems
-* Tool Calling
-* Prompt Engineering
-* Reflection Loops
-* LLM Evaluation
+### AI Career Copilot — Agentic Resume Evaluation & Interview Preparation
 
-### Retrieval & RAG
+[GitHub](https://github.com/k-satyam215/ai-career-copilot) · [Live demo](https://ai-career-copilot-jeutufwmktd6pghwoqkvqo.streamlit.app)
 
-* Advanced RAG
-* HYDE
-* MMR Re-ranking
-* Query Decomposition
-* Semantic Search
-* Dense + Sparse Retrieval
-* FAISS
-* ChromaDB
-* Pinecone
+- Seven-agent resume-to-job evaluation and interview-preparation platform with deterministic scoring, role-aware analysis, hybrid retrieval, and MCP tools.
+- FastAPI, Streamlit, Docker, and GitHub Actions CI/CD.
+- **161 pytest tests.**
 
-### Backend & DevOps
+### AI Legal Advisor — Hybrid RAG for Indian Law
 
-* FastAPI
-* Docker
-* Docker Compose
-* GitHub Actions
-* CI/CD
-* Streamlit
-* Async Python
+[GitHub](https://github.com/k-satyam215/legal-ai) · [Live demo](https://huggingface.co/spaces/Satyam970/legal-ai)
 
-### Programming
+- Hindi/Hinglish legal-information assistant using FastAPI, FAISS, BM25, LangChain, and an LLM.
+- Hybrid retrieval, grounded citations, conversational context, legal notice generation, Docker, and CI/CD.
+- **202 pytest tests.**
 
-* Python
-* Java
-* SQL
+## Internship experience
 
----
+- **Generative AI Intern — Edunet Foundation (IBM SkillsBuild | AICTE):** built AI Career Copilot as a capstone using multi-agent workflows, hybrid retrieval, APIs, automated tests, and CI/CD.
+- **Virtual Cloud Intern — Microsoft Elevate (AICTE):** explored Azure cloud fundamentals, deployment concepts, and scalable application architecture.
 
-# 🚀 Featured Projects
+## Certifications
 
-## 🐞 RepoMind AI — Autonomous Software Engineering Agent
+Oracle Cloud Infrastructure AI Foundations · Oracle Agentic AI Certified Foundations Associate · Google AI Essentials · Kaggle 5-Day AI Agents Program · Generative AI with LangChain & Hugging Face
 
-🔗 GitHub: https://github.com/k-satyam215/repomind-ai
+## Connect
 
-🔗 Live Demo: https://huggingface.co/spaces/Satyam970/repomind-ai
-
-* Built an autonomous AI debugging agent that performs repository analysis, bug detection, fix generation, validation, and automated GitHub PR creation.
-* Designed a stateful LangGraph workflow with reflection-driven retry loops and async parallel processing.
-* Implemented MCP-powered tool execution, sandboxed pytest validation, and ChromaDB vector memory.
-* Achieved a 68.2% fix success rate across real open-source repositories.
-* Delivered Dockerized deployment, CI/CD, SSE streaming, and 70 automated tests.
-
----
-
-## 💼 AI Career Copilot — Agentic Resume Evaluation & Interview Preparation
-
-🔗 GitHub: https://github.com/k-satyam215/ai-career-copilot
-
-🔗 Live Demo: https://ai-career-copilot-jeutufwmktd6pghwoqkvqo.streamlit.app
-
-* Built a 7-agent evaluation platform for ATS validation, resume scoring, career guidance, and interview preparation.
-* Implemented hybrid RAG using HYDE, MMR re-ranking, dense retrieval, and keyword filtering.
-* Developed FastAPI APIs, MCP tools, and Streamlit interfaces.
-* Delivered 157 automated tests with 91% coverage and production-ready CI/CD workflows.
-
----
-
-## ⚖️ AI Legal Advisor — Hybrid RAG System for Indian Law
-
-🔗 GitHub: https://github.com/k-satyam215/legal-ai
-
-* Built a Hindi/Hinglish-aware legal assistance platform using FastAPI, FAISS, BM25, LangChain, and LLMs.
-* Implemented hybrid retrieval, grounded legal citations, conversational memory, legal notice generation, and timeline creation.
-* Developed production-ready APIs, Docker deployment, and GitHub Actions CI/CD.
-* Delivered 110+ automated tests and reliability-focused RAG architecture.
-
----
-
-## 💼 Internship Experience
-
-### AI/ML Intern — Generative AI
-
-Edunet Foundation (IBM SkillsBuild | AICTE)
-
-* Built AI Career Copilot using LangChain, FastAPI, MCP, and hybrid RAG.
-* Designed multi-agent workflows and retrieval pipelines.
-* Implemented automated testing, Docker deployment, and CI/CD workflows.
-
-### Virtual Cloud Intern
-
-Microsoft Elevate (AICTE Initiative)
-
-* Explored Azure cloud fundamentals and deployment concepts.
-* Learned scalable cloud architecture and AI application deployment principles.
-
----
-
-## 🏆 Certifications
-
-* Oracle Cloud Infrastructure AI Foundations
-* Google AI Essentials
-* Kaggle AI Agents Program
-* Generative AI with LangChain & Hugging Face
-* AI/ML Internship – IBM SkillsBuild
-
----
-
-## 📫 Connect With Me
-
-💼 LinkedIn: https://linkedin.com/in/satyam-kumar-266b38254
-
-💻 GitHub: https://github.com/k-satyam215
-
-📧 Email: [satyam.ai.dev@gmail.com](mailto:satyam.ai.dev@gmail.com)
-
----
-
-⭐ Building Agentic AI systems, LLM applications, and production-grade RAG pipelines.
+[LinkedIn](https://linkedin.com/in/satyam-kumar-266b38254) · [GitHub](https://github.com/k-satyam215) · [Email](mailto:satyam.ai.dev@gmail.com)
