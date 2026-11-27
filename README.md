@@ -41,7 +41,8 @@ I build end-to-end AI applications across agentic workflows, retrieval, API deve
 
 ### Generative AI Intern — Edunet Foundation (IBM SkillsBuild | AICTE)
 **Dec 2025 – Feb 2026**
-- Built AI Career Copilot as a capstone using multi-agent workflows, hybrid retrieval, APIs, automated tests, and CI/CD.
+- Built Generative AI applications using FastAPI, FAISS-backed retrieval, RAG pipelines, and LLM APIs; added automated tests and repeatable Docker/GitHub Actions CI/CD delivery.
+- Delivered AI Career Copilot as the capstone: a seven-agent resume-to-job evaluation pipeline (4 deterministic + 3 LLM agents) with HyDE/MMR retrieval and an MCP tool server; **161 pytest tests, 91% coverage, deployed on Streamlit Cloud.**
 
 ## Certifications
 Oracle Cloud Infrastructure AI Foundations · Oracle Agentic AI Certified Foundations Associate · Google AI Essentials · Kaggle 5-Day AI Agents Program · Generative AI with LangChain & Hugging Face
